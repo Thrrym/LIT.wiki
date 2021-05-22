@@ -18,11 +18,11 @@ Based on [Reference](https://www.w3.org/TR/activitypub/#create-activity-outbox).
     "id": "https://example.com/~mallory/article/72",
     "type": "article",
     "content": {
-      author: "",
-      title: "",
-      journal: "",
-      year: "",
-      volume: "",
+      "author": "",
+      "title": "",
+      "journal": "",
+      "year": "",
+      "volume": "",
     },
   },
 }
