@@ -6,7 +6,7 @@ Based on [ActivityPub](https://www.w3.org/TR/activitypub/). Showing standardized
 
 ## `Create` Activity
 
-Based on [Reference](https://www.w3.org/TR/activitypub/#create-activity-outbox). Modified to include literature specific fields. Here shown a example based on bibtex type article. This needs comment by the Database and Client-Server Groups.
+Based on [ActivityPub](https://www.w3.org/TR/activitypub/#create-activity-outbox) and [Activity Vocabulary](https://www.w3.org/TR/activitystreams-vocabulary/#dfn-create). Modified to include literature specific fields in `content` of the `object`. Here shown a example based on bibtex type article. This needs comment by the Database and Client-Server Groups.
 
 ```
 {
