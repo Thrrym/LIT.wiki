@@ -16,6 +16,7 @@ Based on [Reference](https://www.w3.org/TR/activitypub/#create-activity-outbox).
   "actor": "https://example.net/~mallory",
   "object": {
     "id": "https://example.com/~mallory/article/72",
+    "attributedTo": "https://example.net/~mallory",
     "type": "article",
     "content": {
       "author": "",
@@ -25,6 +26,7 @@ Based on [Reference](https://www.w3.org/TR/activitypub/#create-activity-outbox).
       "volume": "",
     },
   },
+  "cc": ["https://example.com/~erik/followers",
 }
 
 ```
