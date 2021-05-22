@@ -4,7 +4,7 @@ Welcome to the LIT wiki!
 
 Based on [ActivityPub](https://www.w3.org/TR/activitypub/). Showing standardized Activities.
 
-## `CREATE`
+## `Create` Activity
 
 ```
 {
@@ -14,18 +14,15 @@ Based on [ActivityPub](https://www.w3.org/TR/activitypub/). Showing standardized
   "actor": "https://example.net/~mallory",
   "object": {
     "id": "https://example.com/~mallory/note/72",
-    "type": "Note",
-    "attributedTo": "https://example.net/~mallory",
-    "content": "This is a note",
-    "published": "2015-02-10T15:04:55Z",
-    "to": ["https://example.org/~john/"],
-    "cc": ["https://example.com/~erik/followers",
-           "https://www.w3.org/ns/activitystreams#Public"]
+    "type": "article",
+    "content": {
+      author: "",
+      title: "",
+      journal: "",
+      year: "",
+      volume: "",
+    },
   },
-  "published": "2015-02-10T15:04:55Z",
-  "to": ["https://example.org/~john/"],
-  "cc": ["https://example.com/~erik/followers",
-         "https://www.w3.org/ns/activitystreams#Public"]
 }
 
 ```
