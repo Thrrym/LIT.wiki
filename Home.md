@@ -6,6 +6,8 @@ Based on [ActivityPub](https://www.w3.org/TR/activitypub/). Showing standardized
 
 ## `Create` Activity
 
+Based on [Reference](https://www.w3.org/TR/activitypub/#create-activity-outbox). Modified to include literature specific fields. Here shown a example based on bibtex type article. This needs comment by the Database Group.
+
 ```
 {
   "@context": "https://www.w3.org/ns/activitystreams",
@@ -13,7 +15,7 @@ Based on [ActivityPub](https://www.w3.org/TR/activitypub/). Showing standardized
   "id": "https://example.net/~mallory/87374",
   "actor": "https://example.net/~mallory",
   "object": {
-    "id": "https://example.com/~mallory/note/72",
+    "id": "https://example.com/~mallory/article/72",
     "type": "article",
     "content": {
       author: "",
