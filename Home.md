@@ -26,7 +26,8 @@ Based on [Reference](https://www.w3.org/TR/activitypub/#create-activity-outbox).
       "volume": "",
     },
   },
-  "cc": ["https://example.com/~erik/followers",
+  "published": "2015-02-10T15:04:55Z",
+  "cc": ["https://example.com/~erik/followers"],
 }
 
 ```
