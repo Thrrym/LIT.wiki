@@ -19,7 +19,7 @@ This needs comment by the Database and Client-Server Groups.
   "object": {
     "id": "https://example.com/~mallory/article/72",
     "attributedTo": "https://example.net/~mallory",
-    "type": "article",
+    "type": "bibtex_article",
     "content": {
       "author": "S.K. Bhaumik, R. Rangaraju, M.A. Venkataswamy, T.A. Bhaskaran, M.A. Parameswara",
       "title": "Fatigue fracture of crankshaft of an aircraft engine",
